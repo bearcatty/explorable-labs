@@ -1,0 +1,17 @@
+{
+  "name": "explorable-labs",
+  "version": "1.0.0",
+  "description": "Open-source Agent Skill and zero-auth Cloudflare Workers read-only MCP server for Explorable Press (33 disciplines, 660 verified interactive primary-source labs).",
+  "type": "module",
+  "license": "MIT",
+  "homepage": "https://explorablepress.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bearcatty/explorable-labs.git"
+  },
+  "scripts": {
+    "sync": "node scripts/sync-catalog.mjs",
+    "test": "node scripts/test-mcp.mjs",
+    "deploy": "npx wrangler deploy --config worker/wrangler.toml"
+  }
+}

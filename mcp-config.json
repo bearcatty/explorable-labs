@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "explorable-labs": {
+      "url": "https://explorable-mcp.bearcatty.workers.dev/mcp"
+    }
+  }
+}
